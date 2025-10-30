@@ -1,0 +1,74 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+.todo-container {
+  background: #fff;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+h1 {
+  text-align: center;
+  color: #22223b;
+}
+
+#todo-form {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+#todo-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+#todo-form button {
+  padding: 10px 16px;
+  border: none;
+  background: #4fa3f7;
+  color: #fff;
+  border-radius: 4px;
+  margin-left: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.todo-actions button {
+  background: none;
+  border: none;
+  margin-left: 6px;
+  color: #868e96;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 3px 5px;
+  border-radius: 3px;
+  transition: background 0.1s;
+}
+
+.todo-actions button:hover {
+  background: #ececec;
+  color: #0056b3;
+}
